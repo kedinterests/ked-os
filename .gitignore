@@ -40,3 +40,6 @@ secrets/
 # Logs
 logs/
 *.log
+
+# MRF review queue exports (contain members' contact details)
+internal/mrf-audit/review-queue-*/
