@@ -32,7 +32,7 @@
     set('line', p.basin + ' · ' + p.states.map(s => s.abbr).join(' · '));
     set('region', p.basin + ', ' + p.region);
     put('today', '<span class="long">' + new Date().toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }) + '</span><span class="short">' + new Date().toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' }) + '</span>');
-    put('nav', p.nav.map((n, i) => '<a href="' + (n === 'Counties' ? '#counties' : '#') + '"' + (i ? '' : ' aria-current="page"') + '>' + esc(n) + '</a>').join('') + '<a class="push" href="#">Search</a>');
+    put('nav', p.nav.map((n, i) => '<a href="' + ({ Counties: '#counties', Companies: '#companies', Jobs: '#jobs' }[n] || '#') + '"' + (i ? '' : ' aria-current="page"') + '>' + esc(n) + '</a>').join('') + '<a class="push" href="#">Search</a>');
     set('rig-lab', p.data.rigs.label);
     set('letter-h', 'The ' + p.short + ', weekly');
     set('letter-p', 'Rig counts, production and the week\'s stories from ' + p.where + ', with a link to every original. One email, Monday mornings.');
@@ -43,6 +43,16 @@
     set('jobs-price', p.jobs.price);
     put('operators', p.jobs.operators.map(o => '<li><a href="#">' + esc(o) + ' <span>Careers →</span></a></li>').join(''));
     set('about', 'Daily coverage of oil and gas in ' + p.where + ': production, drilling, pipelines, mineral rights and jobs, for owners, operators and the people who work the field.');
+    if (p.companies) {
+      const C = p.companies;
+      set('cos-h', 'Companies in the ' + p.short);
+      set('cos-p', 'Who operates, gathers, ships and services wells across ' + p.where + ', with the names that changed hands.');
+      put('cos-ops', C.operators.map(o => '<li><b>' + esc(o.name) + (o.hq ? '<i>' + esc(o.hq) + '</i>' : '') + '</b><span>' + esc(o.note) + '</span></li>').join(''));
+      put('cos-mid', C.midstream.map(o => '<li><b>' + esc(o.name) + '</b><span>' + esc(o.note) + '</span></li>').join(''));
+      set('cos-svc', C.services.join(' · '));
+      put('cos-renamed', C.renamed.map(([o, n, y]) => '<tr><td>' + esc(o) + '</td><td>' + esc(n) + (y ? '<small>' + esc(y) + '</small>' : '') + '</td></tr>').join(''));
+      set('cos-asof', C.asof);
+    }
     put('network', p.network.map(([n, u]) => '<li><a href="' + esc(u) + '">' + esc(n) + '</a></li>').join(''));
     put('sources', [['U.S. Energy Information Administration', 'https://www.eia.gov/'], [p.data.rigs.source_name, p.data.rigs.source_url], ['FRED, St. Louis Fed', 'https://fred.stlouisfed.org/']]
       .map(([n, u]) => '<li><a href="' + esc(u) + '">' + esc(n) + '</a></li>').join(''));

@@ -227,13 +227,16 @@
  },
  "jobs": {
   "operators": [
+   "Chord Energy",
    "Continental Resources",
-   "EOG Resources",
    "ConocoPhillips",
-   "ExxonMobil / XTO Energy",
-   "Northern Oil & Gas",
-   "Slawson Exploration",
-   "Petro-Hunt"
+   "Devon Energy",
+   "Chevron",
+   "Kraken Resources",
+   "XTO Energy",
+   "Petro-Hunt",
+   "Hunt Oil",
+   "EOG Resources"
   ],
   "price": "Standard company listings are $49 a year."
  },
@@ -250,5 +253,193 @@
    "Carbon Capture",
    "https://www.ccus.com/"
   ]
- ]
+ ],
+ "companies": {
+  "asof": "Shares are of North Dakota oil output in February 2026, from Department of Mineral Resources figures. Directory checked December 14, 2026. Companies can ask for a listing or a correction.",
+  "operators": [
+   {
+    "name": "Chord Energy",
+    "hq": "Houston",
+    "note": "18.5% of state oil, the largest share. Built from Whiting, Oasis and Enerplus, plus XTO acreage bought in 2025."
+   },
+   {
+    "name": "Continental Resources",
+    "hq": "Oklahoma City",
+    "note": "15.2%, and the most North Dakota wells of any operator. Privately held by the Hamm family since 2022."
+   },
+   {
+    "name": "ConocoPhillips",
+    "hq": "Houston",
+    "note": "13.3%, including the Marathon Oil position acquired in 2024."
+   },
+   {
+    "name": "Devon Energy",
+    "hq": "Oklahoma City",
+    "note": "10.5%, from WPX and Grayson Mill, which held the former Equinor and Newfield acreage."
+   },
+   {
+    "name": "Chevron",
+    "hq": "Houston",
+    "note": "10.1%, from Hess, acquired in July 2025."
+   },
+   {
+    "name": "Kraken Resources",
+    "hq": "Houston",
+    "note": "5%, about 404,000 net acres after buying Zavanna in March 2026."
+   },
+   {
+    "name": "XTO Energy",
+    "hq": "ExxonMobil",
+    "note": "4.5%, still permitting wells after selling 48,000 net acres to Chord."
+   },
+   {
+    "name": "Petro-Hunt",
+    "hq": "Dallas",
+    "note": "3.5%, with about 640 producing North Dakota wells."
+   },
+   {
+    "name": "Phoenix Operating",
+    "hq": "Irvine, Calif.",
+    "note": "3%, passed 50,000 barrels a day in July 2026. Field office in Dickinson."
+   },
+   {
+    "name": "Hunt Oil",
+    "hq": "Dallas",
+    "note": "2.8%, in Mountrail, Dunn and Divide counties."
+   },
+   {
+    "name": "EOG Resources",
+    "hq": "Houston",
+    "note": "Still developing the Parshall area it opened in 2006."
+   },
+   {
+    "name": "Slawson Exploration",
+    "hq": "",
+    "note": "Drilling in Mountrail County and in Roosevelt County, Montana."
+   },
+   {
+    "name": "Northern Oil & Gas",
+    "hq": "Non-operator",
+    "note": "The largest public company that buys interests in wells others drill."
+   }
+  ],
+  "midstream": [
+   {
+    "name": "ONEOK",
+    "note": "The largest gatherer and processor in the Williston, with the Bakken NGL and Elk Creek lines."
+   },
+   {
+    "name": "Energy Transfer",
+    "note": "Operates Dakota Access and owns the former Crestwood gathering systems."
+   },
+   {
+    "name": "Kinder Morgan",
+    "note": "Hiland gathering, plus the Outrigger gas system bought in 2025."
+   },
+   {
+    "name": "Targa Resources",
+    "note": "Sole owner of Targa Badlands since 2025."
+   },
+   {
+    "name": "Hess Midstream",
+    "note": "Separating from Chevron under a new name. Closing is targeted for year end."
+   },
+   {
+    "name": "Enbridge",
+    "note": "Its Bakken system carries most of the crude now being tested for chlorides."
+   },
+   {
+    "name": "True Companies",
+    "note": "Bridger, Belle Fourche and Butte pipelines. Family owned, based in Casper."
+   },
+   {
+    "name": "WBI Energy",
+    "note": "Building Bakken East, filed at FERC in December 2026."
+   },
+   {
+    "name": "Bayou Midstream II",
+    "note": "Bought the Argent gathering system in November 2026."
+   }
+  ],
+  "services": [
+   "Halliburton",
+   "SLB",
+   "Baker Hughes",
+   "Patterson-UTI",
+   "Helmerich & Payne",
+   "Nabors",
+   "Precision Drilling",
+   "Ensign",
+   "Cyclone Drilling",
+   "Stoneham Drilling",
+   "NOV",
+   "Weatherford",
+   "TechnipFMC",
+   "ProFrac",
+   "RPC (Cudd)",
+   "Select Water Solutions"
+  ],
+  "renamed": [
+   [
+    "Whiting Petroleum",
+    "Chord Energy",
+    "2022"
+   ],
+   [
+    "Oasis Petroleum",
+    "Chord Energy",
+    "2022"
+   ],
+   [
+    "Kodiak Oil & Gas",
+    "Chord Energy",
+    "via Whiting, 2014"
+   ],
+   [
+    "Enerplus",
+    "Chord Energy",
+    "2024"
+   ],
+   [
+    "QEP Resources",
+    "Chord Energy",
+    "via Oasis, 2021"
+   ],
+   [
+    "SM Energy (Raven, Bear Den)",
+    "Chord Energy",
+    "via Oasis, 2016"
+   ],
+   [
+    "Marathon Oil",
+    "ConocoPhillips",
+    "2024"
+   ],
+   [
+    "Hess",
+    "Chevron",
+    "2025"
+   ],
+   [
+    "Statoil / Equinor",
+    "Devon Energy",
+    "via Grayson Mill, 2021 and 2024"
+   ],
+   [
+    "Newfield",
+    "Devon Energy",
+    "via Ovintiv and Grayson Mill"
+   ],
+   [
+    "WPX Energy",
+    "Devon Energy",
+    "2021"
+   ],
+   [
+    "Zavanna",
+    "Kraken Resources",
+    "2026"
+   ]
+  ]
+ }
 }

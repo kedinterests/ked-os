@@ -102,3 +102,22 @@ touch: the last geology layer is always sand or gray.
 - Eagle Ford's rig count is typed in weekly from Baker Hughes, which blocks scripted downloads. The ear shows the week it covers.
 - Story sourcing and cadence: who picks and summarizes the six stories each week.
 - Production in the big figure is statewide for Bakken (EIA has no Bakken-only monthly series) and EIA's STEO region estimate for Eagle Ford.
+
+## Bakken launch content (2026-12-14)
+
+The six Bakken stories are real, checked against each original page, summarized in our words, and linked to the source. Headlines are ours, not the outlet's. Dates are the original publication dates.
+
+The companies directory replaces the 2013-2015 list on the current site. Production shares come from Department of Mineral Resources figures for February 2026, as reported by the Minot Daily News. "Old names, where they went" lists only ownership chains that are confirmed.
+
+Left out because they could not be confirmed:
+- Apache, Arsenal, Earthstone, Emerald, Forestar, Linn, Prima and Triangle: the current holders of their Bakken assets.
+- Occidental's assets (Lime Rock Resources) and Halcon's operated assets (Bruin E&P): what happened after those sales.
+- Basin Transload, New Frontier Midstream and Sterling Energy.
+
+Re-check after year end:
+- Hess Midstream's new name and closing.
+- XTO's listed HQ, which currently reads "ExxonMobil".
+
+Open items:
+- No reputable Bakken jobs story ran between October and December 2026; the newest is KFYR's from March 13. The jobs column shows no story until a new one appears.
+- The current site's courthouse, tax office and chamber directories cover only 8 of 27 counties. Stark County's courthouse phone is listed with a Texas area code (979). Fix both before moving them over.
