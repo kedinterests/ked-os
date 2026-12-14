@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basin site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="template/site.css">
+<!-- Live figures come from the data Worker (worker/), deployed in Kenny's Cloudflare account; local data.json is the fallback. -->
+<meta name="basin-data" content="https://basin-network-data.kenny-45a.workers.dev">
+</head>
+<body>
+<!-- One template for every play. ?play=<slug> loads plays/<slug>/play.json, articles.json and data.json. -->
+
+<div class="top">
+  <div class="wrap">
+    <span data-k="today"></span>
+    <span class="when" data-k="region"></span>
+    <span class="end"><a href="#letter">Newsletter</a><a href="#">Advertise</a><a href="https://www.mineralrightsforum.com/">Forum</a></span>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="ear l" aria-label="Prices">
+      <span class="lab">Spot prices</span>
+      <div class="row"><b>WTI</b><span><span data-k="wti"></span> <span data-k="wti-chg"></span></span></div>
+      <div class="row"><b>Henry Hub</b><span><span data-k="hh"></span> <span data-k="hh-chg"></span></span></div>
+      <span class="meta" data-k="price-asof"></span>
+    </div>
+    <a class="plate" href="#" data-k="home">
+      <span class="name" data-k="name"></span>
+      <span class="line" data-k="line"></span>
+    </a>
+    <div class="ear r" aria-label="Rig count">
+      <span class="lab" data-k="rig-lab"></span>
+      <span class="big" data-k="rig-count"></span>
+      <span class="meta" data-k="rig-asof"></span>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="wrap" data-k="nav"></div></nav>
+<div class="wrap" data-k="placeholder-note"></div>
+
+<main>
+<section class="front">
+  <div class="wrap">
+    <div class="lead-col">
+      <div data-k="lead"></div>
+      <div class="seconds" data-k="seconds"></div>
+      <div class="thirds" data-k="thirds"></div>
+      <a class="more" href="#" data-k="more"></a>
+      <div class="ad lb">Advertisement · 728 × 90</div>
+    </div>
+    <aside class="rail" aria-label="Newsletter and sponsors">
+      <div>
+        <div class="letter" id="letter">
+          <h4 data-k="letter-h"></h4>
+          <p data-k="letter-p"></p>
+          <form onsubmit="return false">
+            <label class="sr" for="em">Email address</label>
+            <input id="em" type="email" placeholder="you@example.com">
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="desk"><b>How we cover the basin</b>We read the wires, regional papers, regulators and company filings each morning, write a short summary of what matters and link to the original. Figures on this page come straight from public data and show the date they were published.</div>
+      </div>
+      <div class="ad mr">Advertisement<br>300 × 250</div>
+    </aside>
+  </div>
+</section>
+
+<section class="prod" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="top-row"><h2 id="p-h">Production and drilling</h2><span class="meta" data-k="fetched"></span></div>
+    <div class="figure">
+      <div>
+        <p class="num" data-k="prod"></p>
+        <p class="unit" data-k="prod-unit"></p>
+        <p class="chg" data-k="prod-chg"></p>
+      </div>
+      <div class="chart">
+        <div data-k="chart"></div>
+        <div class="axis"><span data-k="chart-from"></span><span data-k="chart-to"></span></div>
+      </div>
+    </div>
+    <div class="facts" data-k="facts"></div>
+    <div class="rigs" data-k="rig-panels"></div>
+  </div>
+</section>
+
+<section class="counties" id="counties" aria-labelledby="c-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="sec" id="c-h" data-k="counties-h"></h2>
+      <p>Courthouses, tax offices and chambers of commerce for every county on the play.</p>
+    </div>
+    <div class="states" data-k="states"></div>
+    <div class="dirlinks"><a href="#">Courthouses</a><a href="#">Tax offices</a><a href="#">Chambers of commerce</a><a href="#">Maps</a></div>
+  </div>
+</section>
+
+<section class="xsec" aria-labelledby="x-h">
+  <div class="wrap head">
+    <h2 class="sec" id="x-h" data-k="geo-h"></h2>
+    <p data-k="geo-p"></p>
+  </div>
+  <div data-k="layers"></div>
+</section>
+
+<section class="jobs dark" aria-labelledby="j-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="sec" id="j-h" data-k="jobs-h"></h2>
+      <div class="price"><p data-k="jobs-price"></p><a class="btn" href="#">List your company</a></div>
+    </div>
+    <div class="cols">
+      <div><h3>Operator careers</h3><ul data-k="operators"></ul></div>
+      <div><h3>By company</h3><ul>
+        <li><a href="#">Oilfield services <span>→</span></a></li>
+        <li><a href="#">Pipeline &amp; midstream <span>→</span></a></li>
+        <li><a href="#">All operators <span>→</span></a></li>
+      </ul></div>
+      <div><h3>Jobs news</h3><ul data-k="jobs-news"></ul></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="name" data-k="foot-name"></div>
+      <p class="about" data-k="about"></p>
+    </div>
+    <div><h4>News</h4><ul data-k="foot-news"></ul></div>
+    <div><h4>Directory</h4><ul><li><a href="#counties">Counties</a></li><li><a href="#">Companies</a></li><li><a href="#">Maps</a></li><li><a href="#">Geology</a></li></ul></div>
+    <div><h4>Network</h4><ul data-k="network"></ul></div>
+    <div><h4>Data sources</h4><ul data-k="sources"></ul></div>
+    <div class="fine"><span data-k="copy"></span><span>Summaries are ours. Every story links to the original publisher.</span></div>
+  </div>
+</footer>
+
+<script src="template/app.js"></script>
+</body>
+</html>

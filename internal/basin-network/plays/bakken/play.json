@@ -1,0 +1,254 @@
+{
+ "slug": "bakken",
+ "domain": "bakkenshale.com",
+ "wordmark": [
+  "Bakken",
+  "Shale"
+ ],
+ "short": "Bakken",
+ "basin": "Williston Basin",
+ "where": "the Williston Basin",
+ "region": "North Dakota and Montana",
+ "timezone": "America/Chicago",
+ "theme": {
+  "accent": "#387C2C",
+  "accent_dark": "#7DBA6A",
+  "accent_tint": "#E3EDDD",
+  "paper": "#F4F2EC",
+  "paper_2": "#EBE8DF"
+ },
+ "nav": [
+  "News",
+  "Drilling",
+  "Pipeline & Midstream",
+  "Mineral Rights",
+  "Jobs",
+  "Companies",
+  "Counties",
+  "Maps"
+ ],
+ "data": {
+  "production": {
+   "type": "eia_state_crude",
+   "series": "MCRFPND2",
+   "label": "North Dakota crude oil",
+   "unit": "barrels a day"
+  },
+  "rigs": {
+   "type": "ndic",
+   "label": "Rigs drilling in North Dakota",
+   "source_name": "NDIC Department of Mineral Resources",
+   "source_url": "https://www.dmr.nd.gov/oilgas/riglist.asp",
+   "county_codes": {
+    "BIL": "Billings",
+    "BOT": "Bottineau",
+    "BOW": "Bowman",
+    "BRK": "Burke",
+    "DIV": "Divide",
+    "DUN": "Dunn",
+    "GV": "Golden Valley",
+    "MCH": "McHenry",
+    "MCK": "McKenzie",
+    "MCL": "McLean",
+    "MTL": "Mountrail",
+    "REN": "Renville",
+    "SLP": "Slope",
+    "STK": "Stark",
+    "WRD": "Ward",
+    "WIL": "Williams"
+   },
+   "source_short": "NDIC"
+  },
+  "facts": [
+   {
+    "value": "218",
+    "label": "rigs at the all-time peak",
+    "note": "May 29, 2012"
+   },
+   {
+    "value": "27",
+    "label": "counties across two states sit on the play",
+    "note": "16 ND, 11 MT"
+   }
+  ]
+ },
+ "states": [
+  {
+   "name": "North Dakota",
+   "abbr": "ND",
+   "counties": [
+    [
+     "Billings",
+     "Medora"
+    ],
+    [
+     "Bottineau",
+     "Bottineau"
+    ],
+    [
+     "Bowman",
+     "Bowman"
+    ],
+    [
+     "Burke",
+     "Bowbells"
+    ],
+    [
+     "Divide",
+     "Crosby"
+    ],
+    [
+     "Dunn",
+     "Manning"
+    ],
+    [
+     "Golden Valley",
+     "Beach"
+    ],
+    [
+     "McHenry",
+     "Towner"
+    ],
+    [
+     "McKenzie",
+     "Watford City"
+    ],
+    [
+     "McLean",
+     "Washburn"
+    ],
+    [
+     "Mountrail",
+     "Stanley"
+    ],
+    [
+     "Renville",
+     "Mohall"
+    ],
+    [
+     "Slope",
+     "Amidon"
+    ],
+    [
+     "Stark",
+     "Dickinson"
+    ],
+    [
+     "Ward",
+     "Minot"
+    ],
+    [
+     "Williams",
+     "Williston"
+    ]
+   ]
+  },
+  {
+   "name": "Montana",
+   "abbr": "MT",
+   "counties": [
+    [
+     "Daniels",
+     "Scobey"
+    ],
+    [
+     "Dawson",
+     "Glendive"
+    ],
+    [
+     "Fallon",
+     "Baker"
+    ],
+    [
+     "Garfield",
+     "Jordan"
+    ],
+    [
+     "McCone",
+     "Circle"
+    ],
+    [
+     "Prairie",
+     "Terry"
+    ],
+    [
+     "Richland",
+     "Sidney"
+    ],
+    [
+     "Roosevelt",
+     "Wolf Point"
+    ],
+    [
+     "Sheridan",
+     "Plentywood"
+    ],
+    [
+     "Valley",
+     "Glasgow"
+    ],
+    [
+     "Wibaux",
+     "Wibaux"
+    ]
+   ]
+  }
+ ],
+ "geology": {
+  "title": "Three layers under the Williston Basin",
+  "intro": "The Bakken was laid down in the late Devonian and early Mississippian: an upper shale, a middle dolomite and a lower shale, with the Three Forks beneath.",
+  "layers": [
+   {
+    "name": "Upper shale",
+    "fig": "1951",
+    "text": "Oil was first found in the Bakken in 1951. The formation takes its name from Henry Bakken, the farmer who owned the land where the first well reached it.",
+    "tone": "gray"
+   },
+   {
+    "name": "Middle dolomite",
+    "fig": "400B",
+    "text": "Barrels of oil equivalent estimated in place. Recovery estimates run from 3 to 10 percent.",
+    "tone": "accent",
+    "thick": true
+   },
+   {
+    "name": "Lower shale",
+    "fig": "2006",
+    "text": "Elm Coulee in Montana proved economic in 2003. Operators moved into North Dakota after EOG's Parshall discovery in 2006.",
+    "tone": "ink"
+   },
+   {
+    "name": "Three Forks, below",
+    "fig": "+2B",
+    "text": "Barrels the Three Forks could yield, per a 2010 NDIC study.",
+    "tone": "sand"
+   }
+  ]
+ },
+ "jobs": {
+  "operators": [
+   "Continental Resources",
+   "EOG Resources",
+   "ConocoPhillips",
+   "ExxonMobil / XTO Energy",
+   "Northern Oil & Gas",
+   "Slawson Exploration",
+   "Petro-Hunt"
+  ],
+  "price": "Standard company listings are $49 a year."
+ },
+ "network": [
+  [
+   "Eagle Ford Shale",
+   "https://www.eaglefordshale.com/"
+  ],
+  [
+   "Mineral Rights Forum",
+   "https://www.mineralrightsforum.com/"
+  ],
+  [
+   "Carbon Capture",
+   "https://www.ccus.com/"
+  ]
+ ]
+}

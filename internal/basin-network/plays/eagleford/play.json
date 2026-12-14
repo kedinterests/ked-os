@@ -1,0 +1,235 @@
+{
+ "slug": "eagleford",
+ "domain": "eaglefordshale.com",
+ "wordmark": [
+  "Eagle Ford",
+  "Shale"
+ ],
+ "short": "Eagle Ford",
+ "basin": "South Texas",
+ "where": "South Texas",
+ "region": "Texas",
+ "timezone": "America/Chicago",
+ "theme": {
+  "accent": "#A8480C",
+  "accent_dark": "#E4701E",
+  "accent_tint": "#F3E2D3",
+  "paper": "#F4EFE6",
+  "paper_2": "#EBE3D6"
+ },
+ "nav": [
+  "News",
+  "Drilling",
+  "Pipeline & Midstream",
+  "Mineral Rights",
+  "Jobs",
+  "Companies",
+  "Counties",
+  "Maps"
+ ],
+ "data": {
+  "production": {
+   "type": "eia_steo",
+   "series": "COPREF",
+   "label": "Eagle Ford region crude oil",
+   "unit": "barrels a day"
+  },
+  "rigs": {
+   "type": "manual",
+   "label": "Rigs drilling in the Eagle Ford",
+   "source_name": "Baker Hughes rig count",
+   "source_url": "https://rigcount.bakerhughes.com/na-rig-count",
+   "source_short": "Baker Hughes"
+  },
+  "facts": [
+   {
+    "value": "3",
+    "label": "windows across the play: oil, condensate and dry gas",
+    "note": "North to south"
+   },
+   {
+    "value": "30",
+    "label": "counties on the play",
+    "note": "Texas"
+   }
+  ]
+ },
+ "states": [
+  {
+   "name": "Texas",
+   "abbr": "TX",
+   "counties": [
+    [
+     "Atascosa",
+     "Jourdanton"
+    ],
+    [
+     "Austin",
+     "Bellville"
+    ],
+    [
+     "Bastrop",
+     "Bastrop"
+    ],
+    [
+     "Bee",
+     "Beeville"
+    ],
+    [
+     "Brazos",
+     "Bryan"
+    ],
+    [
+     "Burleson",
+     "Caldwell"
+    ],
+    [
+     "Colorado",
+     "Columbus"
+    ],
+    [
+     "DeWitt",
+     "Cuero"
+    ],
+    [
+     "Dimmit",
+     "Carrizo Springs"
+    ],
+    [
+     "Duval",
+     "San Diego"
+    ],
+    [
+     "Fayette",
+     "La Grange"
+    ],
+    [
+     "Frio",
+     "Pearsall"
+    ],
+    [
+     "Goliad",
+     "Goliad"
+    ],
+    [
+     "Gonzales",
+     "Gonzales"
+    ],
+    [
+     "Grimes",
+     "Anderson"
+    ],
+    [
+     "Karnes",
+     "Karnes City"
+    ],
+    [
+     "La Salle",
+     "Cotulla"
+    ],
+    [
+     "Lavaca",
+     "Hallettsville"
+    ],
+    [
+     "Lee",
+     "Giddings"
+    ],
+    [
+     "Leon",
+     "Centerville"
+    ],
+    [
+     "Live Oak",
+     "George West"
+    ],
+    [
+     "Madison",
+     "Madisonville"
+    ],
+    [
+     "Maverick",
+     "Eagle Pass"
+    ],
+    [
+     "McMullen",
+     "Tilden"
+    ],
+    [
+     "Milam",
+     "Cameron"
+    ],
+    [
+     "Robertson",
+     "Franklin"
+    ],
+    [
+     "Washington",
+     "Brenham"
+    ],
+    [
+     "Webb",
+     "Laredo"
+    ],
+    [
+     "Wilson",
+     "Floresville"
+    ],
+    [
+     "Zavala",
+     "Crystal City"
+    ]
+   ]
+  }
+ ],
+ "geology": {
+  "title": "The Eagle Ford, top to bottom",
+  "intro": "A Late Cretaceous shale that runs from the Mexican border toward East Texas, sitting between the Austin Chalk and the Buda Limestone.",
+  "layers": [
+   {
+    "name": "Austin Chalk, above",
+    "fig": "1920s",
+    "text": "The chalk above the Eagle Ford has produced since the 1920s and is drilled again today from the same pads.",
+    "tone": "gray"
+   },
+   {
+    "name": "Eagle Ford Shale",
+    "fig": "2008",
+    "text": "Petrohawk's first well in La Salle County opened the play in 2008. Depth and pressure split it into oil, condensate and dry gas windows from north to south.",
+    "tone": "accent",
+    "thick": true
+   },
+   {
+    "name": "Buda Limestone, below",
+    "fig": "Base",
+    "text": "The hard limestone floor under the shale, and a target of its own in parts of the trend.",
+    "tone": "sand"
+   }
+  ]
+ },
+ "jobs": {
+  "operators": [
+   "EOG Resources",
+   "ConocoPhillips",
+   "Devon Energy",
+   "Crescent Energy",
+   "Expand Energy",
+   "BPX Energy"
+  ],
+  "price": "Standard company listings are $49 a year."
+ },
+ "network": [
+  [
+   "Bakken Shale",
+   "https://www.bakkenshale.com/"
+  ],
+  [
+   "Mineral Rights Forum",
+   "https://www.mineralrightsforum.com/"
+  ],
+  [
+   "Carbon Capture",
+   "https://www.ccus.com/"
+  ]
+ ]
+}

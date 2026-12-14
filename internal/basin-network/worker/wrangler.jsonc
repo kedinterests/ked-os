@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "basin-network-data",
+  "main": "src/index.js",
+  // Kenny Dubose's Cloudflare account (Kenny@kedinterests.com)
+  "account_id": "45ae261c0e3c9f91d9fa2ba50e735ea3",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // 6:15 AM and 12:15 PM Central. NDIC posts the rig list each morning; EIA daily prices land through the day.
+  "triggers": { "crons": ["15 12 * * *", "15 18 * * *"] },
+  "kv_namespaces": [
+    { "binding": "BASIN_DATA", "id": "9ece3b0d5db941bf85e25d60b9eeca44" }
+  ]
+  // Secrets (wrangler secret put): EIA_API_KEY (Keeper: "EIA API Key"), ADMIN_TOKEN (for PUT /manual/<slug>)
+}

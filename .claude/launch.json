@@ -49,6 +49,33 @@
         "/Users/chrismalone/os-systems/ked-os/internal/bakken/redesign-2026"
       ],
       "port": 8799
+    },
+    {
+      "name": "basin-network",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8801",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/Users/chrismalone/os-systems/ked-os/internal/basin-network"
+      ],
+      "port": 8801
+    },
+    {
+      "name": "basin-worker",
+      "runtimeExecutable": "wrangler",
+      "runtimeArgs": [
+        "dev",
+        "--test-scheduled",
+        "--port",
+        "8802",
+        "--cwd",
+        "/Users/chrismalone/os-systems/ked-os/internal/basin-network/worker"
+      ],
+      "port": 8802
     }
   ]
 }

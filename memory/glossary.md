@@ -34,6 +34,8 @@ description: Key terms and acronyms used in KED Interests work
 | ROS | Run of Site — a line item that targets all ad units in a placement rather than specific ones |
 | CTR | Click-Through Rate — clicks divided by impressions, expressed as a percentage |
 | Sponsorship | GAM line item type — takes priority over standard ads, typically used for direct-sold campaigns |
+| Basin network template | One shared home page design for every play site (Bakken, Eagle Ford, later plays), driven by a per-play `play.json`. Lives in `internal/basin-network/` |
+| Play | A drilling area with its own site (Bakken, Eagle Ford). Each play is one folder under `internal/basin-network/plays/` |
 
 ## Add New Terms
 

@@ -1,0 +1,11 @@
+{
+ "placeholder": true,
+ "items": [
+  {"type": "Drilling", "headline": "Karnes and McMullen counties see the most new permits this quarter", "summary": "Placeholder summary. Two sentences from the editor say what the original piece reported and why it matters to owners and operators here, then send the reader to the source.", "source": "Wire service", "url": "#", "date": "2026-12-12"},
+  {"type": "Pipeline & Midstream", "headline": "New gas line from the Webb County dry gas window nears service", "summary": "Placeholder summary of the original report, in the editor's words.", "source": "Trade press", "url": "#", "date": "2026-12-11"},
+  {"type": "Mineral Rights", "headline": "How Texas pooling rules apply to Eagle Ford owners with small tracts", "summary": "Placeholder summary of the original guide, in the editor's words.", "source": "State agency", "url": "#", "date": "2026-12-10"},
+  {"type": "Companies", "headline": "Operator sells Gonzales County wells to a private buyer", "summary": "Placeholder summary of the company's release.", "source": "Company release", "url": "#", "date": "2026-12-09"},
+  {"type": "Jobs News", "headline": "Pleasanton and Cotulla employers add field technician openings", "summary": "Placeholder summary of the original report.", "source": "Workforce board", "url": "#", "date": "2026-12-08"},
+  {"type": "Eagle Ford News", "headline": "County road repairs funded by oilfield fees begin in Dimmit County", "summary": "Placeholder summary of the county notice.", "source": "Regional newspaper", "url": "#", "date": "2026-12-05"}
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "placeholder": true,
+ "items": [
+  {"type": "Drilling", "headline": "McKenzie and Dunn counties hold most of the basin's crews heading into winter", "summary": "Placeholder summary. Two sentences from the editor say what the original piece reported and why it matters to owners and operators here, then send the reader to the source.", "source": "Wire service", "url": "#", "date": "2026-12-12"},
+  {"type": "Pipeline & Midstream", "headline": "Gathering line work north of Watford City aims to cut flaring on new wells", "summary": "Placeholder summary of the original report, in the editor's words.", "source": "Regional newspaper", "url": "#", "date": "2026-12-11"},
+  {"type": "Mineral Rights", "headline": "What to check on a royalty statement after a well changes operators", "summary": "Placeholder summary of the original guide, in the editor's words.", "source": "State agency", "url": "#", "date": "2026-12-10"},
+  {"type": "Companies", "headline": "Midsize operator adds Williams County acreage in an all-cash deal", "summary": "Placeholder summary of the company's release.", "source": "Company release", "url": "#", "date": "2026-12-09"},
+  {"type": "Jobs News", "headline": "Williston employers report steady hiring for CDL drivers and lease operators", "summary": "Placeholder summary of the original report.", "source": "Job Service", "url": "#", "date": "2026-12-08"},
+  {"type": "Bakken News", "headline": "Regulators set January hearings on new spacing units in Divide County", "summary": "Placeholder summary of the hearing docket.", "source": "Regulator docket", "url": "#", "date": "2026-12-05"}
+ ]
+}
